@@ -1,0 +1,1 @@
+Stop searching for a professional [**barber in Ipswich town centre**](https://coalcity.co.uk/about-us/) because coal city barbers and beauty is the ultimate solution for you. Book an appointment today.
