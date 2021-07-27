@@ -1,0 +1,1 @@
+Are you in need of professional [**hairdressers in Ipswich**](https://coalcity.co.uk/hair-dresser/)? Get in touch with coal city barbers and beauty to get exactly what you are looking for. They have trained professionals for all your needs.
