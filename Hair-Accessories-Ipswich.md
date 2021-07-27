@@ -1,0 +1,1 @@
+Stop your search for unique [**hair accessories in Ipswich**](https://coalcity.co.uk/product-category/hair-accessories/) as coal city barbers ad beauty has got you all covered. They have a wide range of hair and beauty products.
