@@ -1,0 +1,1 @@
+Coal barbers and beauty is the best [**hair products shop in Ipswich**](https://coalcity.co.uk/product-category/hair-care/). They have good quality and original hair products. Contact them to learn more about what they offer. 
