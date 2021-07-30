@@ -1,0 +1,1 @@
+Coal city barbers and beauty have the [**best barbers in Ipswich**](https://gb.enrollbusiness.com/BusinessProfile/5532435/Coal%20City%20Barbers%20and%20Beauty%20Ltd.). They provide quality hairdressing and beauty services at affordable prices. Contact them to learn more about their services.
