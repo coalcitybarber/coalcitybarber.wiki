@@ -1,0 +1,1 @@
+Stop searching for a [**barbershop near me**](http://www.lacartes.com/business/Coal-City-Barbers-and-Beauty-Ltd-/1899363) because coal city barbers and beauty has got you all covered. To book an appointment or learn more about them get in touch with them now.
