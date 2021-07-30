@@ -1,0 +1,1 @@
+Are your web searches all about '[**barbers near me**](https://www.brownbook.net/business/49796052/coal-city-barbers-and-beauty-ltd)'? You can stop searching and head to coal city barbers and beauty for a quality haircut. Contact them to learn more about their services.
