@@ -1,0 +1,1 @@
+Coal city barbers and beauty is the ultimate solution for all your hair matters. They have the [**top barbers in Ipswich**](https://visual.ly/community/Infographics/lifestyle/barbers-ipswich-town-centre). Visit their website to learn more about what they offer.
