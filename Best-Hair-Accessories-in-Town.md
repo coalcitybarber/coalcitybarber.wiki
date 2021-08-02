@@ -1,0 +1,1 @@
+As the [**fashion trends**](https://coalcitybarber.tumblr.com/post/658404247241687040/style-your-hair-with-the-best-hair-accessories-in) change with the changing season, we try to remain in constant touch with such changes. Getting new hair colour or a different cut with bangs or curls adds a perfect addition to our look and elevates it even more.
