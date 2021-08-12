@@ -1,0 +1,1 @@
+Find the [**best afro hair products in Ipswich**](https://citysquares.com/b/coal-city-barbers-and-beauty-ltd-24424213) at coal city barbers and beauty ltd. They offer a wide range of hair and beauty products available in various colours, sizes and shapes.
