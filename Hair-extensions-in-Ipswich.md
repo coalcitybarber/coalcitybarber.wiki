@@ -1,0 +1,1 @@
+Are you looking for [**hair extensions in Ipswich**](https://www.merchantcircle.com/coal-city-barbers-and-beauty-ltd--ipswich-ma)? Get in touch with them to buy the best hair extensions in town. They have quality hair products at affordable prices.
