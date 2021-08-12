@@ -1,0 +1,1 @@
+Get the best quality [**organic afro hair products**](http://www.expressbusinessdirectory.com/Companies/Coal-City-Barbers-and-Beauty-Ltd-C1186948) at coal city barbers and beauty. They offer quality hairdressing services at affordable prices. They also provide a wide range of beauty products.
