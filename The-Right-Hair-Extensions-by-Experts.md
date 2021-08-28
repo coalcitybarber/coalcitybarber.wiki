@@ -1,0 +1,1 @@
+Coal City Barbers and Beauty Limited is a [**Hair Extensions**](https://coalcitybarber.blogspot.com/2021/08/the-right-hair-extensions-by-experts-at.html) Shop in Ipswich, and our services about Hair Extensions in Ipswich are renowned by our clients. We offer the most effective services at affordable prices under expert assistance which makes the entire experience exemplary.
