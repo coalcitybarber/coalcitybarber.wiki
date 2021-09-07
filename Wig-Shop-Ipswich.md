@@ -1,0 +1,1 @@
+Coal city barbers and beauty is the best [**Wig Shop Ipswich**](https://visual.ly/community/Infographics/business/blue-magic). They have a wide variety of wigs available in different colours, textures and sizes. 
