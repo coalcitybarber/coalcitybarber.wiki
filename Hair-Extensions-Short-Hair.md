@@ -1,0 +1,1 @@
+Are you struggling with short hair for a long time? Coal city barbers and beauty have a solution for you. Try out their new [**hair extensions for short hair**](https://www.ilocatelocal.com/ipswich/health-beauty-lifestyle/esohe-oaikhena) now. Contact them to learn more about what they offer. 
