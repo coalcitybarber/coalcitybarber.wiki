@@ -1,0 +1,1 @@
+Barbers at coal city use top quality [**barber equipment's**](https://www.n49.com/biz/4524484/coal-city-barbers-and-beauty-ltd-eng-ipswich-16-st-matthew39s-st/) to give you a hairstyle that suits your style they provide quality haircuts at affordable prices. Contact them today!
