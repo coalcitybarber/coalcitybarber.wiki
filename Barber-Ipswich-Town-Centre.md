@@ -1,0 +1,1 @@
+Stop searching for a professional [**barber in Ipswich town centre**](http://myhuckleberry.com/business-listing.aspx?id=26091739&from=account) because coal city barbers and beauty is the ultimate solution for you. Book an appointment today.
