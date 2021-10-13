@@ -1,0 +1,1 @@
+If you are looking for the best [**Ipswich's Hairdressers**](http://www.askjaynee.com/united-kingdom/ipswich/beauty/coal-city-barbers-and-beauty-ltd), you can contact Coal city barbers and beauty Ltd. They will meet all your hair care needs in the most efficient way possible.
