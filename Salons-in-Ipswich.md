@@ -1,0 +1,1 @@
+Stop searching for [**Salons in Ipswich**](https://www.screencast.com/t/C2tMllbY) because coal city barbers and beauty is a one-stop destination for you. Get in touch with them to learn more about their services.
